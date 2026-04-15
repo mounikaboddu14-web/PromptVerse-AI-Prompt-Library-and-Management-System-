@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="sidebar">
+<h2>⚡ PromptVerse</h2>
+
+<ul>
+<li>🏠 Dashboard</li>
+<li>🔥 Trending</li>
+<li>📚 Library</li>
+<li>📁 My Prompts</li>
+<li>🤖 AI Tools</li>
+</ul>
+
+<button onclick="logout()">Logout</button>
+</div>
+
+<div class="content">
+
+<h1>Welcome 🎉</h1>
+
+<div class="cards">
+<div class="card-box">18+ Prompts</div>
+<div class="card-box">0 Favorites</div>
+<div class="card-box">0 Custom</div>
+</div>
+
+<h2>AI Prompt Generator</h2>
+
+<input id="topic" placeholder="Enter topic">
+<button onclick="generatePrompt()">Generate</button>
+
+<p id="result"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
